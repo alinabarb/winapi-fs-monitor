@@ -1,0 +1,33 @@
+# Visual Studio build & cache
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+*.tlog
+*.lastbuildstate
+*.obj
+*.ilk
+*.pdb
+*.exp
+*.lib
+*.exe
+*.dll
+*.iobj
+*.ipdb
+*.user
+*.userosscache
+*.suo
+*.aps
+*.ncb
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+
+# OS & temporary files
+Thumbs.db
+Desktop.ini
+~$*
+*.tmp
